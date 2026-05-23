@@ -67,3 +67,4 @@ async def chat_stream(req: ChatRequest):
         rag_chat_stream(req.query),
         media_type="text/plain"
     )
+
